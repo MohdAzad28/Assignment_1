@@ -1,0 +1,12 @@
+{
+  "name": "demoqa-cypress-automation",
+  "version": "1.0.0",
+  "description": "DemoQA Cypress Automation",
+  "scripts": {
+    "test": "cypress run",
+    "test:open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^15.0.0"
+  }
+}
